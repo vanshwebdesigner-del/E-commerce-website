@@ -95,6 +95,11 @@
         right: 0;
         padding: 2px;
     }
+    .cart-box{
+        position: fixed;
+    top: 25%;
+   left: 80%;
+    }
 
     /* Search bar */
     .search {
@@ -215,6 +220,12 @@
         font-size: 11px;
     }
 
+    .cart-box{
+        position: fixed;
+    top: 55%;
+   left: 55%;
+    }
+
 }
 
 /* ===== MOBILE FOOTER FIX ===== */
@@ -235,6 +246,16 @@
     .amazon-acc > div {
         width: 100%;
         min-width: 0;
+    }
+    .product-details-box .addcart{
+        bottom: 15%;
+    left: 50%;
+    }
+
+    .cart-box{
+        position: fixed;
+    top: 25%;
+   left: 70%;
     }
 
     .amazon-acc p {
@@ -353,11 +374,17 @@
 }
 
 /* Extra small screens */
-@media screen and (max-width: 380px) {
+@media screen and (max-width: 480px) {
 
     .amazon-acc {
         gap: 25px 10px;
         padding: 20px 10px;
+    }
+
+    .cart-box{
+        position: fixed;
+    top: 25%;
+   left: 60%;
     }
 
     .amazon-acc p {

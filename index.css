@@ -652,7 +652,6 @@ background-position: center;
     visibility: hidden;
     border-radius: 10px;
     border-radius: 13px;
-    overflow-x: auto;
     padding-top: 30px;
 }
 .main-cart{
@@ -770,7 +769,7 @@ header {
 .product-details-box {
     max-width: calc(100vw - 30px);
     max-height: calc(100vh - 30px);
-    overflow: auto;
+    /* overflow: auto; */
 }
 .product-details-box img {
     max-width: 100%;
