@@ -194,6 +194,13 @@
     .All-box {
         max-width: 85vw;
     }
+    .card-first div img{
+        object-fit: contain;
+    }
+    .card-first{
+        gap: 0;
+        row-gap: 40px;
+    }
 
 }
 
